@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تحميل تطبيق رجال الفجر</title>
+<meta name="description" content="تطبيق مجاني لإمام المسجد: سجّل حضور أولاد الحي لصلاة الفجر، وبشّر أهاليهم، وكرّمهم بشهادة بعد ٤٠ يوماً.">
+<meta name="theme-color" content="#0B1430">
+<meta property="og:title" content="رجال الفجر — تطبيق مجاني لإمام المسجد">
+<meta property="og:description" content="سجّل حضور أولاد الحي لصلاة الفجر، وبشّر أهاليهم، وكرّمهم بشهادة بعد ٤٠ يوماً.">
+<meta property="og:image" content="https://rijal-alfajr.github.io/icon-512.png">
+<meta property="og:url" content="https://rijal-alfajr.github.io/download/">
+<meta property="og:type" content="website">
+<link rel="icon" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1430;--bg2:#13204A;--gold:#D9B45A;--gold2:#F3DC9A;--ink:#E9EEF8;--mute:#9AA8C7;--line:rgba(217,180,90,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Cairo,system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:hidden;
+  background:radial-gradient(120% 60% at 50% 0%,#1D2E63 0%,var(--bg) 60%) fixed}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:
+  radial-gradient(1px 1px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 12%,#fff 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 40% 8%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 88% 34%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 22% 42%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 62% 26%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 6% 66%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 94% 72%,#fff 50%,transparent 51%)}
+.wrap{position:relative;max-width:520px;margin:0 auto;padding:calc(28px + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom))}
+.hero{text-align:center;padding:18px 0 8px}
+.icon{width:112px;height:112px;border-radius:28px;margin:0 auto;display:block;box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(217,180,90,.25)}
+h1{font-family:'Aref Ruqaa',serif;font-size:64px;line-height:1.3;margin-top:14px;
+  background:linear-gradient(180deg,var(--gold2),var(--gold) 70%,#B08A36);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:19px;font-weight:800;margin-top:2px}
+.sub{color:var(--mute);font-size:15px;margin-top:6px;line-height:1.8}
+.btns{display:grid;gap:12px;margin:26px 0 8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:16px;padding:16px 18px;font-weight:900;font-size:18px;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn small{font-weight:600;font-size:13px;opacity:.75}
+.primary{color:#1A1405;background:linear-gradient(180deg,var(--gold2),var(--gold));box-shadow:0 10px 30px rgba(217,180,90,.3)}
+.ghost{color:var(--ink);border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.btn svg{width:22px;height:22px;flex:none}
+.note{text-align:center;color:var(--mute);font-size:13px}
+.sec{margin-top:30px}
+.sec h2{font-size:17px;font-weight:800;color:var(--gold2);display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.sec h2:after{content:"";flex:1;height:1px;background:var(--line)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.feat{border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;background:rgba(19,32,74,.55)}
+.feat i{font-style:normal;font-size:24px;display:block}
+.feat b{display:block;font-size:13.5px;margin-top:6px;line-height:1.5}
+.how{display:grid;gap:10px}
+.step{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:13px 14px;background:rgba(19,32,74,.55)}
+.num{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#1A1405;background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.step b{display:block;font-size:15px}
+.step span{color:var(--mute);font-size:13.5px;line-height:1.7}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tab{flex:1;border:1px solid var(--line);border-radius:12px;padding:9px;font:inherit;font-weight:800;color:var(--mute);background:transparent;cursor:pointer}
+.tab.on{color:#1A1405;background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:transparent}
+.pane{display:none}.pane.on{display:grid}
+.foot{text-align:center;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;line-height:2}
+.foot a{color:var(--ink);text-decoration:none;font-weight:800;direction:ltr;display:inline-block}
+.gold{color:var(--gold2)}
+.hadith{font-size:14px;color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main class="wrap">
+  <section class="hero">
+    <img class="icon" src="../icon-512.png" alt="رجال الفجر">
+    <h1>رجال الفجر</h1>
+    <p class="tag">تطبيق مجاني لإمام المسجد</p>
+    <p class="sub">سجّل حضور أولاد الحي لصلاة الفجر، وبشّر أهاليهم برسالة واتساب، وكرّمهم بشهادة فخمة بعد ٤٠ يوماً.</p>
+  </section>
+
+  <div class="btns">
+    <a class="btn primary" id="apk" href="../app.apk" download="rijal-alfajr.apk">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.4 11.4 0 00-9.84 0L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+      تحميل لأندرويد <small>APK</small>
+    </a>
+    <a class="btn ghost" id="open" href="../">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h5"/></svg>
+      فتح التطبيق مباشرة
+    </a>
+  </div>
+  <p class="note">مجاني بالكامل · بدون إعلانات · بدون حساب</p>
+
+  <section class="sec">
+    <h2>ليش «رجال الفجر»؟</h2>
+    <div class="feats">
+      <div class="feat"><i>✅</i><b>حضور الفجر<br>بدقيقة وحدة</b></div>
+      <div class="feat"><i>💬</i><b>بشارة واتساب<br>لأهل كل ولد</b></div>
+      <div class="feat"><i>🏆</i><b>شهادة تكريم<br>بعد ٤٠ يوم</b></div>
+      <div class="feat"><i>📶</i><b>بيشتغل<br>بدون إنترنت</b></div>
+      <div class="feat"><i>🔒</i><b>البيانات على<br>جوالك بس</b></div>
+      <div class="feat"><i>🎁</i><b>مجاني<br>بالكامل</b></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>طريقة التثبيت</h2>
+    <div class="tabs">
+      <button class="tab" data-p="and">أندرويد</button>
+      <button class="tab" data-p="ios">آيفون</button>
+    </div>
+    <div class="how pane" id="and">
+      <div class="step"><div class="num">١</div><div><b>اضغط «تحميل لأندرويد»</b><span>بينزل ملف التطبيق على جوالك خلال ثواني.</span></div></div>
+      <div class="step"><div class="num">٢</div><div><b>افتح الملف من الإشعارات أو التنزيلات</b><span>إذا طلب الجوال «السماح بالتثبيت من هذا المصدر»، فعّلها وارجع.</span></div></div>
+      <div class="step"><div class="num">٣</div><div><b>اضغط «تثبيت»</b><span>بتلاقي أيقونة «رجال الفجر» على شاشتك، وجاهز للاستخدام.</span></div></div>
+    </div>
+    <div class="how pane" id="ios">
+      <div class="step"><div class="num">١</div><div><b>افتح الرابط من متصفح Safari</b><span>اضغط «فتح التطبيق مباشرة» من هالصفحة.</span></div></div>
+      <div class="step"><div class="num">٢</div><div><b>اضغط زر المشاركة</b><span>المربّع يلي فيه سهم لفوق، بأسفل الشاشة.</span></div></div>
+      <div class="step"><div class="num">٣</div><div><b>اختار «إضافة إلى الشاشة الرئيسية»</b><span>بتصير أيقونة «رجال الفجر» على شاشتك متل أي تطبيق.</span></div></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="hadith">«الدالُّ على الخيرِ كفاعلِه»</div>
+    ✦ صدقة جارية على أرواح المسلمين ✦<br>
+    من تطوير شركة <b class="gold">MZ GOLDEN</b><br>
+    للمساعدة عبر واتساب: <a href="https://wa.me/963933029074" id="wa">+963 933 029 074</a>
+  </footer>
+</main>
+<script>
+const ua = navigator.userAgent, isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function show(p){ document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.p === p)); document.querySelectorAll('.pane').forEach(x => x.classList.toggle('on', x.id === p)); }
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => show(t.dataset.p));
+show(isIOS ? 'ios' : 'and');
+if (isIOS){ const a = document.getElementById('apk'), o = document.getElementById('open'); a.className = 'btn ghost'; o.className = 'btn primary'; o.parentNode.insertBefore(o, a); }
+function hit(p){ try{ new Image().src = 'https://rijal-alfajr.goatcounter.com/count?p=' + encodeURIComponent(p) + '&r=' + encodeURIComponent(document.referrer) + '&rnd=' + Math.random(); }catch(e){} }
+hit('/download');
+document.getElementById('apk').addEventListener('click', () => hit('event/apk-download'));
+document.getElementById('wa').addEventListener('click', () => hit('event/download-whatsapp'));
+</script>
+</body>
+</html>
