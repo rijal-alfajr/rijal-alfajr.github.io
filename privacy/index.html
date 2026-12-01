@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الخصوصية وحماية البيانات — رجال الفجر</title>
+<meta name="description" content="بيانات أولادك محفوظة على جوالك فقط. لا خادم، لا حسابات، ولا أحد يملك نسخة منها — ولا حتى نحن.">
+<meta name="theme-color" content="#0B1430">
+<meta property="og:title" content="رجال الفجر — بياناتك على جوالك فقط">
+<meta property="og:description" content="لا خادم، لا حسابات، ولا أحد يملك نسخة من بيانات أولادك — ولا حتى نحن.">
+<meta property="og:image" content="https://rijal-alfajr.github.io/icon-512.png">
+<meta property="og:url" content="https://rijal-alfajr.github.io/privacy/">
+<link rel="icon" href="../icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1430;--gold:#D9B45A;--gold2:#F3DC9A;--ink:#E9EEF8;--mute:#9AA8C7;--line:rgba(217,180,90,.22);--ok:#7FD8CC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Cairo,system-ui,sans-serif;color:var(--ink);min-height:100vh;background:radial-gradient(120% 60% at 50% 0%,#1D2E63 0%,var(--bg) 60%) fixed;background-color:var(--bg);line-height:1.8}
+.wrap{max-width:560px;margin:0 auto;padding:calc(26px + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom))}
+.top{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.top img{width:44px;height:44px;border-radius:12px}
+.top b{font-family:'Aref Ruqaa',serif;font-size:28px;color:var(--gold2);line-height:1}
+.hero{margin:26px 0 8px;padding:22px 20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,rgba(217,180,90,.12),rgba(19,32,74,.5))}
+.lock{font-size:34px}
+h1{font-size:24px;font-weight:900;line-height:1.5;margin-top:6px}
+.hero p{color:var(--mute);font-size:15px;margin-top:6px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(11,20,48,.6)}
+h2{font-size:17px;font-weight:800;color:var(--gold2);display:flex;align-items:center;gap:8px;margin:30px 0 12px}
+h2:after{content:"";flex:1;height:1px;background:var(--line)}
+.card{border:1px solid var(--line);border-radius:16px;background:rgba(19,32,74,.55);padding:14px 16px}
+.list{list-style:none;display:grid;gap:10px}
+.list li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.list li i{font-style:normal;flex:none;width:24px;text-align:center}
+.list li span{color:var(--mute);display:block;font-size:13.5px}
+.no li i{color:#F2A3A3}
+.steps{counter-reset:s;list-style:none;display:grid;gap:10px}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.steps li:before{content:counter(s,arabic-indic);flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#1A1405;background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.result{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(127,216,204,.1);border:1px solid rgba(127,216,204,.35);color:var(--ok);font-weight:700;font-size:14.5px}
+a{color:var(--gold2)}
+.foot{text-align:center;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+.foot a{color:var(--ink);font-weight:800;text-decoration:none;direction:ltr;display:inline-block}
+.btn{display:block;text-align:center;text-decoration:none;margin-top:22px;border-radius:14px;padding:14px;font-weight:900;font-size:17px;color:#1A1405;background:linear-gradient(180deg,var(--gold2),var(--gold))}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="top" href="../"><img src="../icon-192.png" alt=""><b>رجال الفجر</b></a>
+
+  <section class="hero">
+    <div class="lock">🔒</div>
+    <h1>بيانات أولادك محفوظة على جوالك فقط</h1>
+    <p>لا يوجد خادم ولا قاعدة بيانات ولا حسابات. لا أحد يملك نسخة من أسماء الأولاد أو أرقام أهاليهم أو حضورهم — ولا حتى نحن مطوّري التطبيق.</p>
+    <div class="pills"><span class="pill">لا خادم</span><span class="pill">لا حسابات</span><span class="pill">لا إعلانات</span><span class="pill">يعمل بدون إنترنت</span></div>
+  </section>
+
+  <h2>ما يحفظه التطبيق على جوالك</h2>
+  <div class="card"><ul class="list">
+    <li><i>👦</i><div>أسماء الأولاد وتاريخ انضمامهم</div></li>
+    <li><i>📋</i><div>سجل الحضور اليومي والأوسمة والشهادات</div></li>
+    <li><i>📱</i><div>رقم ولي الأمر<span>اختياري، لإرسال البشارة عبر واتساب فقط</span></div></li>
+    <li><i>🕌</i><div>اسم المسجد واسم الإمام<span>ليُطبعا على الشهادات</span></div></li>
+  </ul></div>
+  <p style="color:var(--mute);font-size:13.5px;margin-top:8px">هذه البيانات تبقى في ذاكرة المتصفح على جوالك، ولا تُرفع إلى أي مكان.</p>
+
+  <h2>ما الذي يخرج من جوالك؟</h2>
+  <div class="card"><ul class="list">
+    <li><i>💬</i><div>رسالة البشارة لولي الأمر<span>يفتحها التطبيق في واتساب، وأنت من يضغط «إرسال» بنفسك. لا يرسل التطبيق أي رسالة تلقائياً.</span></div></li>
+    <li><i>📊</i><div>أعداد استخدام مجهولة الهوية<span>مثل «تم حفظ حضور يوم» أو «صدرت شهادة» — لنعرف عدد المستفيدين. بلا أسماء ولا أرقام.</span></div></li>
+    <li><i>🤍</i><div>اسم المسجد والمدينة وعدد الأولاد<span>فقط إذا اخترت أنت «عرّفنا بمسجدك» من الإعدادات.</span></div></li>
+  </ul></div>
+
+  <h2>ما لا نفعله أبداً</h2>
+  <div class="card"><ul class="list no">
+    <li><i>✕</i><div>لا نجمع أسماء الأولاد أو أرقام الأهل على أي خادم</div></li>
+    <li><i>✕</i><div>لا نبيع أو نشارك أي بيانات مع أي جهة</div></li>
+    <li><i>✕</i><div>لا نطلب صوراً أو أعماراً أو عناوين أو أرقام هوية</div></li>
+    <li><i>✕</i><div>لا نطلب الوصول لجهات الاتصال أو الصور أو الموقع أو الكاميرا</div></li>
+    <li><i>✕</i><div>لا إعلانات ولا اشتراكات</div></li>
+  </ul></div>
+
+  <h2>جرّبها بنفسك خلال دقيقة</h2>
+  <div class="card">
+    <ol class="steps">
+      <li>افتح التطبيق مرة واحدة وأنت متصل بالإنترنت.</li>
+      <li>فعّل <b>وضع الطيران</b> على جوالك.</li>
+      <li>افتح التطبيق، وسجّل حضور اليوم، وافتح شهادة أحد الأولاد.</li>
+    </ol>
+    <div class="result">✓ كل شيء يعمل بدون إنترنت — لأن بياناتك موجودة على جوالك، لا عندنا.</div>
+  </div>
+
+  <h2>حذف بياناتك</h2>
+  <div class="card"><ul class="list">
+    <li><i>🗑️</i><div>من داخل التطبيق: الإعدادات ← «حذف كل البيانات»</div></li>
+    <li><i>📲</i><div>أو احذف التطبيق، أو امسح بيانات المتصفح<span>تُحذف البيانات نهائياً. ننصح بتصدير نسخة احتياطية قبلها.</span></div></li>
+  </ul></div>
+
+  <h2>الكود مفتوح للمراجعة</h2>
+  <div class="card"><p style="font-size:15px">كود التطبيق كاملاً منشور للعموم، ويستطيع أي مبرمج أو جهة رسمية مراجعته والتحقق من كل ما سبق:<br><a href="https://github.com/rijal-alfajr/rijal-alfajr.github.io" dir="ltr">github.com/rijal-alfajr/rijal-alfajr.github.io</a></p></div>
+
+  <a class="btn" href="../download/">تحميل التطبيق</a>
+
+  <footer class="foot">
+    آخر تحديث: ١ كانون الأول ٢٠٢٦<br>
+    ✦ صدقة جارية من تطوير شركة <b style="color:var(--gold2)">MZ GOLDEN</b> ✦<br>
+    لأي سؤال عن الخصوصية عبر واتساب: <a href="https://wa.me/963933029074">+963 933 029 074</a>
+  </footer>
+</main>
+</body>
+</html>
